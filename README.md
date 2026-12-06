@@ -179,6 +179,10 @@ npm run dev -- --host 127.0.0.1 --port 5173
 ```
 *Frontend Command Dashboard will be accessible at: `http://127.0.0.1:5173`.*
 
+## Public Dashboard Deployment
+
+`render.yaml` defines a public React dashboard and its FastAPI backend. Connect this GitHub repository to Render and deploy the Blueprint to receive the live `onrender.com` URL. The free backend may spin down after inactivity and can take about a minute to wake; the static frontend stays available. Add the generated dashboard URL to the GitHub repository's Website field once deployment completes.
+
 ---
 
 ## 🧪 Automated Verification Test Suite
