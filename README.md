@@ -183,6 +183,10 @@ npm run dev -- --host 127.0.0.1 --port 5173
 
 `render.yaml` defines a public React dashboard and its FastAPI backend. Connect this GitHub repository to Render and deploy the Blueprint to receive the live `onrender.com` URL. The free backend may spin down after inactivity and can take about a minute to wake; the static frontend stays available. Add the generated dashboard URL to the GitHub repository's Website field once deployment completes.
 
+## License
+
+Original project code is licensed under the MIT License. Bundled third-party datasets and assets remain subject to their respective source licenses and attribution terms; see `docs/GEOGRAPHIC_SIMULATION_DATA_SOURCES_AND_LIMITATIONS.md` and dataset provenance metadata.
+
 ---
 
 ## 🧪 Automated Verification Test Suite
