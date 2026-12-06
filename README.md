@@ -158,9 +158,14 @@ tbp/
 cd /path/to/tbp
 ```
 
-### Step 2: Install Python Dependencies & Train ML Model
+### Step 2: Install Backend Dependencies
 ```bash
 pip install -r requirements.txt
+```
+
+The saved ML model is already in `ml/`; model training is optional:
+```bash
+pip install -r requirements-ml.txt
 python ml/train_model.py
 ```
 
@@ -237,8 +242,9 @@ never converted into low/zero risk.
 - `GET /api/india/shelters`
 - `GET /api/india/evacuation/demand`
 
-Use `python backend/data/import_nationwide_data.py --help` for the repeatable population CSV
-and hazard GeoJSON importer. Official or credible source files must be supplied explicitly;
+For the workbook-based population importer, install `requirements-data.txt` first. Then use
+`python backend/data/import_nationwide_data.py --help` for the repeatable population CSV and
+hazard GeoJSON importer. Official or credible source files must be supplied explicitly;
 the importer records their URL, license, observation period, confidence, and verification status.
 
 ### Imported data status
