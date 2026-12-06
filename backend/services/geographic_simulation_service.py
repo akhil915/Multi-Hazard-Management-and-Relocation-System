@@ -9,8 +9,6 @@ from contextlib import closing
 from typing import Dict, Optional
 
 import requests
-from shapely.geometry import Polygon
-
 from .terrain_service import terrain_provider
 
 

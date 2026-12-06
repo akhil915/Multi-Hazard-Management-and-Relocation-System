@@ -2,7 +2,6 @@
 
 import os
 import json
-import numpy as np
 from fastapi import APIRouter, HTTPException
 from ..models.schemas import SimulationRequest, SimulationResponse, SimulationSummary
 from ..services.risk_service import risk_engine
@@ -67,7 +66,7 @@ def run_what_if_simulation(req: SimulationRequest):
         new_rf = max(0.0, orig_rf * (1.0 + req.rainfall_delta_pct / 100.0))
         new_rl = max(0.5, orig_rl + req.river_level_delta_m)
         sat_boost = (req.rainfall_delta_pct / 100.0) * 0.10 if req.rainfall_delta_pct > 0 else (req.rainfall_delta_pct / 100.0) * 0.05
-        new_sat = float(np.clip(orig_sat + sat_boost, 0.1, 1.0))
+        new_sat = max(0.1, min(1.0, orig_sat + sat_boost))
 
         sim_loc["rainfall"] = round(new_rf, 1)
         sim_loc["river_level"] = round(new_rl, 1)
@@ -111,8 +110,8 @@ def run_what_if_simulation(req: SimulationRequest):
         sim_loc.update(relocation_engine.get_location_shelter_assignment(loc))
         simulated_locations.append(sim_loc)
 
-    avg_base = float(np.mean(baseline_scores)) if baseline_scores else 0.0
-    avg_sim = float(np.mean(simulated_scores)) if simulated_scores else 0.0
+    avg_base = sum(baseline_scores) / len(baseline_scores) if baseline_scores else 0.0
+    avg_sim = sum(simulated_scores) / len(simulated_scores) if simulated_scores else 0.0
 
     summary = SimulationSummary(
         baseline_avg_risk=round(avg_base, 1),

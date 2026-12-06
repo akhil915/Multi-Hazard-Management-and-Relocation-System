@@ -1,8 +1,6 @@
 from typing import Optional
 
 from fastapi import APIRouter, HTTPException, Query
-from shapely.geometry import shape
-
 from ..models.geographic_schemas import (
     GeographicSimulationModification,
     GeographicSimulationRequest,
@@ -182,6 +180,8 @@ def get_simulation_buildings(
     if buildings["status"] != "available":
         return buildings
 
+    from shapely.geometry import shape
+
     hazard_geometry = shape(result["impact_geometry"])
     exposed = []
     for feature in buildings["features"]:
@@ -256,6 +256,8 @@ def get_simulation_frames(
                 )
             )
     else:
+        from shapely.geometry import shape
+
         final_geometry = shape(result["impact_geometry"])
         center = result["impact_center"]
         final_area = final_geometry.area

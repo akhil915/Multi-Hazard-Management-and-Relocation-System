@@ -7,9 +7,6 @@ from pathlib import Path
 from typing import Dict, List, Optional
 
 import requests
-from shapely.geometry import LineString, shape
-
-
 ROOT = Path(__file__).resolve().parents[2]
 DATABASE_PATH = ROOT / "backend" / "data" / "india_wide" / "india.sqlite3"
 
@@ -243,6 +240,8 @@ class RoutingService:
             try:
                 route_geometry = route.get("geometry")
                 if route_geometry:
+                    from shapely.geometry import shape
+
                     route_line = shape(route_geometry)
                     hazard_shape = shape(hazard_geometry)
                     intersects = route_line.intersects(hazard_shape)
