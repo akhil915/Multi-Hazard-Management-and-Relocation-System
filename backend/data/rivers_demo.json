@@ -1,0 +1,115 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Alaknanda River System",
+        "basin": "Upper Ganga",
+        "danger_mark_m": 6.5,
+        "current_surge_m": 5.4,
+        "status": "High Alert"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [79.4939, 30.7681],
+          [79.5511, 30.6385],
+          [79.5637, 30.5564],
+          [79.4298, 30.4287],
+          [79.3242, 30.3314],
+          [79.2185, 30.2592],
+          [78.9811, 30.2847],
+          [78.5982, 30.1459],
+          [78.2974, 30.1084],
+          [78.1481, 29.9324]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mandakini River",
+        "basin": "Upper Ganga Tributary",
+        "danger_mark_m": 6.0,
+        "current_surge_m": 6.4,
+        "status": "Critical Danger"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [79.0667, 30.7333],
+          [79.0278, 30.6514],
+          [78.9984, 30.6318],
+          [79.0792, 30.5236],
+          [79.0120, 30.3800],
+          [78.9811, 30.2847]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bhagirathi River",
+        "basin": "Upper Ganga Tributary",
+        "danger_mark_m": 5.8,
+        "current_surge_m": 5.1,
+        "status": "High Alert"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.9300, 30.9800],
+          [78.7371, 31.0367],
+          [78.6189, 30.8142],
+          [78.4354, 30.7268],
+          [78.4802, 30.3789],
+          [78.5982, 30.1459]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Iruvanji / Chaliyar Drainage Basin",
+        "basin": "Western Ghats - Wayanad",
+        "danger_mark_m": 6.5,
+        "current_surge_m": 7.2,
+        "status": "Critical Overflow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [76.1921, 11.5028],
+          [76.1822, 11.5421],
+          [76.1754, 11.5356],
+          [76.1685, 11.5174],
+          [76.1542, 11.4879],
+          [76.1264, 11.5512],
+          [76.0820, 11.6080]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Brahmaputra Main Channel Reach",
+        "basin": "Brahmaputra Basin",
+        "danger_mark_m": 8.0,
+        "current_surge_m": 8.6,
+        "status": "Severe Flood Inundation"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [94.9812, 27.5218],
+          [94.3411, 27.0814],
+          [94.1624, 26.9532],
+          [93.4112, 26.5841],
+          [92.8000, 26.6500],
+          [91.7012, 26.1684]
+        ]
+      }
+    }
+  ]
+}

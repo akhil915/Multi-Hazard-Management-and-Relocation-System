@@ -1,0 +1,47 @@
+{
+  "model_name": "Multi-Hazard Random Forest Risk Regressor",
+  "features": [
+    "rainfall",
+    "river_level",
+    "slope",
+    "distance_to_river",
+    "historical_flood_count",
+    "historical_landslide_count",
+    "elevation",
+    "soil_saturation_index"
+  ],
+  "feature_importances": {
+    "rainfall": 0.5210245538425745,
+    "distance_to_river": 0.15437253342091148,
+    "river_level": 0.1480958137061006,
+    "slope": 0.10959756738602905,
+    "soil_saturation_index": 0.044204685365075144,
+    "elevation": 0.008590692926868317,
+    "historical_landslide_count": 0.007218758100770257,
+    "historical_flood_count": 0.006895395251670802
+  },
+  "metrics": {
+    "r2_score": 0.914,
+    "mae": 2.9695,
+    "rmse": 3.6935
+  },
+  "score_tiers": {
+    "Low": [
+      0,
+      25
+    ],
+    "Moderate": [
+      26,
+      50
+    ],
+    "High": [
+      51,
+      75
+    ],
+    "Critical": [
+      76,
+      100
+    ]
+  },
+  "data_notice": "DEMO DATA: Trained on physically-grounded synthetic hydrological & geomorphic distribution."
+}
